@@ -1,6 +1,0 @@
-<<<<<<< HEAD
-hahaha huh huh
-=======
-hahaha
-happy happy
->>>>>>> happyBranch
